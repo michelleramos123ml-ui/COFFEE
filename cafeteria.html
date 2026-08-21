@@ -1,0 +1,284 @@
+<html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cofee Mich</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: #f6f0e7;
+            color: #3d2b1f;
+
+            /* FONDO AGREGADO */
+            background-image: linear-gradient(rgba(246, 240, 231, 0.85), rgba(246, 240, 231, 0.85)),
+                url("AQUI_PON_LA_IMAGEN_DE_FONDO");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+        }
+
+        /* Barra de navegación */
+        header {
+            background: #4b2e1e;
+            color: rgb(16, 12, 247);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 18px 8%;
+            position: sticky;
+            top: 0;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #e8c27a;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            transition: .3s;
+        }
+
+        nav a:hover {
+            color: #d4a15d;
+        }
+
+        /* Inicio */
+        #inicio {
+            height: 90vh;
+            background: linear-gradient(rgba(0, 0, 0, .45), rgba(0, 0, 0, .45)),
+                url("https://t3.ftcdn.net/jpg/06/71/14/50/360_F_671145034_LoQu8mvvFDqARXOroDhSi2UNvZIZ6dFK.jpg");
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: rgb(250, 252, 251);
+        }
+
+        .inicio-texto {
+            max-width: 700px;
+        }
+
+        .inicio-texto h1 {
+            font-size: 60px;
+            margin-bottom: 20px;
+        }
+
+        .inicio-texto p {
+            font-size: 20px;
+            margin-bottom: 25px;
+        }
+
+        button {
+            padding: 15px 35px;
+            border: none;
+            background: #d4a15d;
+            color: rgb(250, 246, 248);
+            font-size: 18px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background: #e9810b;
+        }
+
+        /* Secciones */
+        section {
+            padding: 70px 10%;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 40px;
+            color: #4b2e1e;
+            font-size: 40px;
+        }
+
+        /* Historia */
+        .barra {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            align-items: center;
+        }
+
+        .barra img {
+            width: 100%;
+            border-radius: 20px;
+        }
+
+        .barra p {
+            font-size: 23px;
+            line-height: 1.8;
+        }
+
+        /* Menú */
+        .menu {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            background: #e8c27a
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, .1);
+            text-align: center;
+        }
+
+        .card h3 {
+            color: #7b4d25;
+            margin-bottom: 15px;
+        }
+
+        .precio {
+            margin-top: 15px;
+            color:#b35c1e ;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        /* Ubicación */
+        .ubicacion {
+            text-align: center;
+            line-height: 2;
+            font-size: 18px;
+        }
+
+        /* Footer */
+        footer {
+            background: #4b2e1e;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            Café Tradición
+        </div>
+
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#historia">Historia</a>
+            <a href="#menu">Menú</a>
+            <a href="#ubicacion">Ubicación</a>
+        </nav>
+    </header>
+
+    <section id="inicio">
+        <div class="inicio-texto">
+            <h1>Café Tradición Colombiana</h1>
+            <p>
+                Revive el encanto de las cafeterías colombianas de los años 80,
+                con café recién molido, pan artesanal y el ambiente cálido de siempre.
+            </p>
+            <button>Conoce Nuestro Menú</button>
+        </div>
+    </section>
+
+    <section id="historia">
+        <h2>Nuestra Historia</h2>
+
+        <div class="barra">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.-00_6sdRDDuBt0JFl-MjbgHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3">
+
+            <p>
+                Nuestra cafeteria nace con el proposito de mantener viva la tracidion del cafe colombiano,
+                inspirada en las clasicas cafeterias de los año 80, ofrece un ambiente calido, con detalles
+                en madera, musica clasica y de la epoca y el inconfundible aroma del cafe recien preparado,
+                aqui cada visita se convierte en un momento para compartir, conversar y disfrytar del autentico
+                sabor de nuestro hermoso pais, Colombia.
+            </p>
+        </div>
+    </section>
+
+    <section id="menu">
+        <h2>Menú Tradicional del dia</h2>
+
+        <div class="menu">
+
+            <div class="card">
+                <h3>Tinto Colombiano</h3>
+                <img src="https://thegoldenlamb.com/wp-content/uploads/2023/12/what-is-a-columbian-tinto-coffee.jpg" width="300px" height="150px">
+                <p>El sabor que despierta tus hermosas mañanas.</p>
+                <div class="precio">$2.00</div>
+            </div>
+
+            <div class="card">
+                <h3>Café con Leche</h3>
+                <img src="https://tse3.mm.bing.net/th/id/OIP.TIiHwOVfkeVcL-XAhROfiwHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" width="300px" height="150">
+                <p>La convinacion perfecta de Café y la cremocidad.</p>
+                <div class="precio">$2.50</div>
+            </div>
+
+            <div class="card">
+                <h3>Almojábana</h3>
+                <img src="https://thumbs.dreamstime.com/b/baked-almojabana-cheese-traditional-colombian-bakery-almojabanas-breakfast-270107370.jpg?w=768" width="300px" height="150">
+                <p>El acompañante perfecto para tu rico café.</p>
+                <div class="precio">$1.50</div>
+            </div>
+
+            <div class="card">
+                <h3>Pan de Bono</h3>
+                <img src="https://igrc.cr/wp-content/uploads/pan-de-bono_i9u6.webp" width="300px" height="150">
+                <p>Tradición y sabor en cada mordida.</p>
+                <div class="precio">$1.00</div>
+            </div>
+
+            <div class="card">
+                <h3>Torta de Chocolate</h3>
+                <img src="https://tse2.mm.bing.net/th/id/OIP.UX7d6IHdkCpmUeYJSnFJywHaE7?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" width="300px" height="150">
+                <p>Cada rebanada es un momento super dulce y agradable.</p>
+                <div class="precio">$3.00</div>
+            </div>
+
+            <div class="card">
+                <h3>Empanadas Colombianas</h3>
+                <img src="https://th.bing.com/th/id/R.4218af0932e5812cb85ce922e2f3ec34?rik=idgXx8FFNCzTGg&riu=http%3a%2f%2f2.bp.blogspot.com%2f-58ZBtUiDAko%2fU8QS46lgBKI%2fAAAAAAAAAFM%2fL0ThzhoRhFg%2fs1600%2fempanadas.jpg&ehk=zheEYUD2sPYloFcIQVTzz750P1klpfjlpLAV2n%2fzcS0%3d&risl=&pid=ImgRaw&r=0" width="300px" height="150">
+                <p>Rellenas de carne y papa.</p>
+                <div class="precio">$0.50</div>
+            </div>
+
+    </section>
+
+    <section id="ubicacion">
+        <h2>Ubicación</h2>
+        
+
+        <div class="ubicacion">
+            <p><strong>Dirección:</strong> Cantón La Labor, La Libertad, El Salvador</p>
+            <p><strong>Horario:</strong> Lunes a Domingo | 7:00 a.m. - 8:00 p.m.</p>
+            <p><strong>Teléfono:</strong> +503 7400 9661</p>
+
+            <img src="./imgs/ubicacion.png" width="250px" height="250px" >
+
+            <p>
+                ¡Te esperamos para compartir una taza de auténtico café colombiano!
+            </p>
+        </div>
+    </section>
+
+</body>
+</html>
+```
